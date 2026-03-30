@@ -1,5 +1,5 @@
 % Construction of model
-% Variabili: col(E), dove E è l'insieme d'archi, e col(e) dà il colore di un arco e
+% Variabili: col(E), dove E è l'insieme degli archi, e col(e) dà il colore di un arco e
 % Domini: {1,2,3}
 % Vincoli: Given a graph <V, E>, ∀ e1, e2, e3 ∈ E, if ∃ v1, v2, v3 ∈ V s.t. e1=v1↔v2, e2=v2↔v3, e3=v3↔v1 ==> {col(e1), col(e2), col(e3)} =/= {1,1,1}, {2,2,2}, {3,3,3}
 
